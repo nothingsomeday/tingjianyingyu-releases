@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.6",
-  "version": "2.0.6",
-  "notes": "1. 移除背词菜单中与学习设置重复的「学习统计与近日回看」入口。\n2. 移除背单词首页中段重复的「当前词书」卡片，首页核心操作区更紧凑清爽。\n3. 将背单词首页搜索栏收窄为纤细单行高度，避免提示文字折行占位。",
-  "apkName": "tingjianyingyu-v2.0.6-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.6/tingjianyingyu-v2.0.6-release.apk",
-  "apkSize": 29758344,
-  "sha256": "a743241bdc97d8fc3f1b8717dd4035479c8f46de92c483af36350188f44f5832",
+  "tag": "v2.0.7",
+  "version": "2.0.7",
+  "notes": "1. 剧集单集详情页最上方新增 16:9 完整视频播放区域，无需先切分片段即可直接播放和观看完整一集视频。\n2. 支持整集进度条自由拖动、倍速切换（0.75x / 1.0x / 1.25x / 1.5x）、实时双语/单语/关闭字幕切换、横屏全屏沉浸播放及快退/快进 10 秒。\n3. 自动复用 FFmpeg 软解多声道音轨、5.1 声道人声增益与全局音频互斥，返回或进入片段精听时自动暂停释放。",
+  "apkName": "tingjianyingyu-v2.0.7-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.7/tingjianyingyu-v2.0.7-release.apk",
+  "apkSize": 29791116,
+  "sha256": "ce0c2386b30c81f0d79c113ae44e9ae46539ea978abcce4208bc703ba90809ac",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
