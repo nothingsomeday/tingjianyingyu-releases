@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.10",
-  "version": "2.0.10",
-  "notes": "1. 将原内置基础词包改名为「托福词汇」，首次启动一次性释放为可手动删除的本地词书，删除后重启不再重新生成。\n2. 覆盖升级或恢复旧备份时自动将原内置基础词包与历史考研核心的已选状态、断点平滑迁移至「托福词汇」，全部学习进度无损保留。\n3. 离线查词词典与「剧集生词本」保持原样不受影响。\n4. 将学习设置页封面徽章与词书管理页中的「自导」等非同步词书类型文案统一改为「本地」。",
-  "apkName": "tingjianyingyu-v2.0.10-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.10/tingjianyingyu-v2.0.10-release.apk",
-  "apkSize": 29807494,
-  "sha256": "ffb4b13561d65acc9265388eebaedc602d2ade1696b6c35f38ceeff039735245",
+  "tag": "v2.0.11",
+  "version": "2.0.11",
+  "notes": "### 更新内容\n- 单集详情页横屏全屏播放全面复用精听页同款影院级播放器，支持右侧滑出倍速与人声增益抽屉、字幕开关与三模式/时间轴微调/导入字幕抽屉、左缘锁屏防误触、无字幕按住偷看、顶部硬字幕遮罩以及上一句/下一句/单句复读。\n- 单集详情页竖屏顶部 16:9 播放窗口接入硬字幕遮罩眼睛按钮与迷你调节条、无底框实时字幕与进度条，底部接入同款播放控制栏与倍速/字幕/字幕时间底部弹出面板。\n- 整集播放与单段精听共用同一套播放控制引擎，默认播完自动暂停并支持切换单集循环。",
+  "apkName": "tingjianyingyu-v2.0.11-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.11/tingjianyingyu-v2.0.11-release.apk",
+  "apkSize": 29791110,
+  "sha256": "bb882afac218e186c1e6929b4b8d9b611857e21fbcd5fea30c799a1c0b1c1263",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
