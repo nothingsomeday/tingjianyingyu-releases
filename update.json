@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.3",
-  "version": "2.0.3",
-  "notes": "### 更新内容\n- 提示条短时防重弹：全应用 6 个页面统一提示条 2.5 秒自动关闭（带撤销停留 3.5 秒），支持右上角关闭与滑动关闭，新提示立即替换旧提示且切页不再重弹。\n- 分级设置重构：首页置顶高亮「AI 接口设置」，按「背单词设置」「剧集精听设置」「通用与外观」三大清爽分组排布，点击进入对应二级专页，消除拥挤与按钮文字截断。\n- 全应用三档外观主题：新增「跟随系统 / 白天 / 黑夜」即时切换，全应用双主题动态适配并联动系统状态栏与导航栏明暗。\n- 诊断日志彻底合并：扩容至 500 条，统一收录背单词与剧集运行日志，一键复制自动在顶部附上设备与背词单行环境快照。\n- 清理废弃旧更新代码：全应用收口唯一更新引擎与顶部单条自适应新版提醒横幅。",
-  "apkName": "tingjianyingyu-v2.0.3-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.3/tingjianyingyu-v2.0.3-release.apk",
-  "apkSize": 29676424,
-  "sha256": "ac8aff127e50fad7a6a80e9a0adb513cec08669680a31069d4fb6dcbb711dcc3",
+  "tag": "v2.0.4",
+  "version": "2.0.4",
+  "notes": "1. 背单词记忆与调度引擎升级为墨墨原版 SSP-MMC 随机最短路径最优控制 + MMX-6 21 参数状态转移模型，自动按个人作答耗时与遗忘规律求解最省力复习间隔，待复习队列按实时回忆概率与紧迫度智能排序。\n2. 新增全本地端侧复习日志与自适应个性化校准（200 条跨天日志解锁轻量拟合、500 条解锁完整 21 参数拟合），配备时间序 80/20 验证集防劣化安全锁，并纳入备份恢复。\n3. 设置页「背单词设置」新增「记忆算法与个性化」二级专页，展示算法状态、近 14 天记忆与耗时画像及一键校准/恢复默认模型。\n4. 切换词书自动完整保留每本词书的学习进度与断点位置，词书管理页直观显示各词书已学与已掌握词数，并新增带二次确认的「清空当前词书学习进度」。",
+  "apkName": "tingjianyingyu-v2.0.4-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.4/tingjianyingyu-v2.0.4-release.apk",
+  "apkSize": 29725580,
+  "sha256": "724db53f3071124380d57a1cce7787035536885a7410934163f1cb6997480424",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
