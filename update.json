@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.11",
-  "version": "2.0.11",
-  "notes": "### 更新内容\n- 单集详情页横屏全屏播放全面复用精听页同款影院级播放器，支持右侧滑出倍速与人声增益抽屉、字幕开关与三模式/时间轴微调/导入字幕抽屉、左缘锁屏防误触、无字幕按住偷看、顶部硬字幕遮罩以及上一句/下一句/单句复读。\n- 单集详情页竖屏顶部 16:9 播放窗口接入硬字幕遮罩眼睛按钮与迷你调节条、无底框实时字幕与进度条，底部接入同款播放控制栏与倍速/字幕/字幕时间底部弹出面板。\n- 整集播放与单段精听共用同一套播放控制引擎，默认播完自动暂停并支持切换单集循环。",
-  "apkName": "tingjianyingyu-v2.0.11-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.11/tingjianyingyu-v2.0.11-release.apk",
-  "apkSize": 29791110,
-  "sha256": "bb882afac218e186c1e6929b4b8d9b611857e21fbcd5fea30c799a1c0b1c1263",
+  "tag": "v2.0.12",
+  "version": "2.0.12",
+  "notes": "### 更新内容\n- 彻底移除单集详情页底部的常驻播放功能栏与视频外置进度白条，恢复清爽宽敞的剧集信息与分段列表浏览空间。\n- 顶部 16:9 竖屏视频小窗采用参考 YouTube 的画面内嵌控件布局：右上角集成硬字幕遮罩眼睛、单句复读、CC 字幕与齿轮设置图标（分别弹出精听同款字幕与倍速/人声增益底部面板），画面中央提供上一句/播放暂停/下一句圆形按钮，左下角显示半透明时间胶囊，右下角为圆形全屏入口，进度条贴合画面底边并在自动隐藏控件时收起为细线。\n- 横屏全屏播放继续完整保持与精听页完全一致的影院界面与右侧滑出抽屉。",
+  "apkName": "tingjianyingyu-v2.0.12-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.12/tingjianyingyu-v2.0.12-release.apk",
+  "apkSize": 29823878,
+  "sha256": "47be5bd2f8c52d2a39cb6a16c55445672f2b0dd1956253ce1ae1b9e90c7284de",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
