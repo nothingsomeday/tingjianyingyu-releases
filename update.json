@@ -1,0 +1,16 @@
+{
+  "tag": "v0.6.4",
+  "version": "0.6.4",
+  "notes": "## 更新内容\n- 新增国内无 VPN 多线路加速自动兜底（全球高速 CDN 清单 + 5 条国内加速镜像自动接力），国内直连也能顺滑检查并下载更新。\n- 自动记住当前可用最快线路，并保留完整 SHA-256 指纹与应用归属校验，全部 78 项单元测试通过。",
+  "apkName": "tingjianyingyu-v0.6.4-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v0.6.4/tingjianyingyu-v0.6.4-release.apk",
+  "apkSize": 26629702,
+  "sha256": "2d5256bf08cd3496a27517f935c7254a4de8b4bbd243846e473713c2f6e53feb",
+  "mirrors": [
+    "https://gh-proxy.org/",
+    "https://hk.gh-proxy.org/",
+    "https://gh-proxy.com/",
+    "https://ghproxy.net/",
+    "https://v6.gh-proxy.org/"
+  ]
+}
