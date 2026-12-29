@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.12",
-  "version": "2.0.12",
-  "notes": "### 更新内容\n- 彻底移除单集详情页底部的常驻播放功能栏与视频外置进度白条，恢复清爽宽敞的剧集信息与分段列表浏览空间。\n- 顶部 16:9 竖屏视频小窗采用参考 YouTube 的画面内嵌控件布局：右上角集成硬字幕遮罩眼睛、单句复读、CC 字幕与齿轮设置图标（分别弹出精听同款字幕与倍速/人声增益底部面板），画面中央提供上一句/播放暂停/下一句圆形按钮，左下角显示半透明时间胶囊，右下角为圆形全屏入口，进度条贴合画面底边并在自动隐藏控件时收起为细线。\n- 横屏全屏播放继续完整保持与精听页完全一致的影院界面与右侧滑出抽屉。",
-  "apkName": "tingjianyingyu-v2.0.12-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.12/tingjianyingyu-v2.0.12-release.apk",
-  "apkSize": 29823878,
-  "sha256": "47be5bd2f8c52d2a39cb6a16c55445672f2b0dd1956253ce1ae1b9e90c7284de",
+  "tag": "v2.0.13",
+  "version": "2.0.13",
+  "notes": "### 更新内容\n- 耗时统计升级为抗异常中位数，并在最优间隔求解前增加 2.0x–4.0x 代价倍比护栏，防止个别长词拼读耗时拉偏复习排期。\n- 首次结算时按单词纯字母长度附加轻量初始难度偏置（≤5 字母 +0.0、6–8 字母 +0.4、9–11 字母 +0.8、≥12 字母 +1.2），二次及后续复习完全由真实回忆轨迹驱动。\n- 新增可选「听音严选」开关（默认关闭）与「听辨难点」自动标记/无辅助连对 2 次自动摘除机制，正常首次单击揭晓不受影响。\n- 内嵌开源标准英语断字/音节规则表（纯离线，零联网依赖），8 字母及以上长词拼读自动按真实音节插入清晰短停顿，短词保持原匀速节奏。\n- 修复记忆画像第 3 张小卡大数值截断问题，改为中位耗时 + 代价倍比两行紧凑展示。",
+  "apkName": "tingjianyingyu-v2.0.13-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.13/tingjianyingyu-v2.0.13-release.apk",
+  "apkSize": 29840998,
+  "sha256": "17bc737ec0ef7c0d1e95803e63c4b97addc501ce4179a59cf6de442fbae340d2",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
