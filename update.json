@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.8",
-  "version": "2.0.8",
-  "notes": "1. 彻底清除旧版当日连对过关与固定插队残留，兼容老存档无损读取。\n2. 每日仅首次作答结算长期记忆与写入拟合日志，当日巩固/快扫绝不污染遗忘曲线。\n3. 新增「稳固（默认）」与「快速」两种当日巩固模式，支持随时切换及末尾收尾快扫。\n4. 新增切后台暂停计时保护与遗忘词重学总耗时累计校准（上限 60 秒）。\n5. 同步更新设置专页与背词页底部按钮动态提示。",
-  "apkName": "tingjianyingyu-v2.0.8-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.8/tingjianyingyu-v2.0.8-release.apk",
-  "apkSize": 29791116,
-  "sha256": "232100a75cb0f687a6e2ac49ade0181b71c43db62d5673a8a7387773744789c7",
+  "tag": "v2.0.9",
+  "version": "2.0.9",
+  "notes": "1. 为模型识别与连通性测试补充 18 秒总请求超时（文本生成 55 秒总超时），彻底防止代理或握手挂死导致永久转圈。\n2. 请求发起前立即写入脱敏开始日志（含服务商与目标域名），异常分支细化区分 DNS 解析、TLS 握手、代理与总超时原因。\n3. 修复服务商下拉框选中态文字截断，支持在识别或测试过程中一键点击取消并即时恢复按钮状态。\n4. 统一单集详情页与精听学习页的视频显示区域高度与顶部位置，将精听步骤选项与引导文字移至视频区域下方。",
+  "apkName": "tingjianyingyu-v2.0.9-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.9/tingjianyingyu-v2.0.9-release.apk",
+  "apkSize": 29807500,
+  "sha256": "5071e2b6df9f3254b09c37b794b1d5bbbd197320f9317dc6df01b78697a2ec38",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
