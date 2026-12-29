@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.5",
-  "version": "2.0.5",
-  "notes": "1. 背单词主页右上角升级为与菜单键风格统一的「设置学习」图标入口，点击进入全新「学习设置」二级专页并自动隐藏底部导航栏。\n2. 全新「学习设置」专页聚合「计划」与「统计」两大区块：展示当前词书封面徽章、掌握进度、预计学完日期与「换本词书」入口；下方提供 2×2 本地真实数据概览卡与「近日回看」快捷入口。\n3. 新增「制定学习计划」底部垂直吸附滚轮弹窗，支持 5～100 词（步长 5 词）滑动吸附与点击选择，实时计算并显示预计学完日期，确认后同步刷新今日计划与自动备份。\n4. 词书管理页大幅瘦身：移除独立上限卡片、底部清空大卡和裸露红字删除，每张词书卡片右侧统一提供「更多（⋮）」菜单，支持对任意词书定向「重新学习」（二次确认，保留其他词书进度）以及本地导入词书的安全「删除」（二次确认）。",
-  "apkName": "tingjianyingyu-v2.0.5-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.5/tingjianyingyu-v2.0.5-release.apk",
-  "apkSize": 29758348,
-  "sha256": "931bc11c9719a314b07ff474fc754c7bd897d13b76bf2bded2d91209e3222ad3",
+  "tag": "v2.0.6",
+  "version": "2.0.6",
+  "notes": "1. 移除背词菜单中与学习设置重复的「学习统计与近日回看」入口。\n2. 移除背单词首页中段重复的「当前词书」卡片，首页核心操作区更紧凑清爽。\n3. 将背单词首页搜索栏收窄为纤细单行高度，避免提示文字折行占位。",
+  "apkName": "tingjianyingyu-v2.0.6-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.6/tingjianyingyu-v2.0.6-release.apk",
+  "apkSize": 29758344,
+  "sha256": "a743241bdc97d8fc3f1b8717dd4035479c8f46de92c483af36350188f44f5832",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
