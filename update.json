@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.9",
-  "version": "2.0.9",
-  "notes": "1. 为模型识别与连通性测试补充 18 秒总请求超时（文本生成 55 秒总超时），彻底防止代理或握手挂死导致永久转圈。\n2. 请求发起前立即写入脱敏开始日志（含服务商与目标域名），异常分支细化区分 DNS 解析、TLS 握手、代理与总超时原因。\n3. 修复服务商下拉框选中态文字截断，支持在识别或测试过程中一键点击取消并即时恢复按钮状态。\n4. 统一单集详情页与精听学习页的视频显示区域高度与顶部位置，将精听步骤选项与引导文字移至视频区域下方。",
-  "apkName": "tingjianyingyu-v2.0.9-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.9/tingjianyingyu-v2.0.9-release.apk",
-  "apkSize": 29807500,
-  "sha256": "5071e2b6df9f3254b09c37b794b1d5bbbd197320f9317dc6df01b78697a2ec38",
+  "tag": "v2.0.10",
+  "version": "2.0.10",
+  "notes": "1. 将原内置基础词包改名为「托福词汇」，首次启动一次性释放为可手动删除的本地词书，删除后重启不再重新生成。\n2. 覆盖升级或恢复旧备份时自动将原内置基础词包与历史考研核心的已选状态、断点平滑迁移至「托福词汇」，全部学习进度无损保留。\n3. 离线查词词典与「剧集生词本」保持原样不受影响。\n4. 将学习设置页封面徽章与词书管理页中的「自导」等非同步词书类型文案统一改为「本地」。",
+  "apkName": "tingjianyingyu-v2.0.10-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.10/tingjianyingyu-v2.0.10-release.apk",
+  "apkSize": 29807494,
+  "sha256": "ffb4b13561d65acc9265388eebaedc602d2ade1696b6c35f38ceeff039735245",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
