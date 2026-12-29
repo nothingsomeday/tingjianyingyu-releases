@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.2",
-  "version": "2.0.2",
-  "notes": "### 更新内容\n- 统一固定内部版本号：彻底解决跨渠道（云盘与 GitHub）覆盖安装提示「已安装更高版本」的问题，任何渠道覆盖安装均无缝继承原有背词与剧集数据。\n- 优化应用内检查更新：优先查询实时发布通道并在发布时自动刷新全球缓存节点，修复因缓存延迟导致搜不到最新版本的问题。\n- 包含 v2.0.1 全部升级：独立剧集文件夹卡片、长按重命名与安全删除、二级剧集单集页，以及全局设置彻底去重收口。",
-  "apkName": "tingjianyingyu-v2.0.2-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.2/tingjianyingyu-v2.0.2-release.apk",
-  "apkSize": 29643700,
-  "sha256": "fd353561f4ef31f2c6dc629f36252768ab8cf80753c54d6d2c324cd3fad236c3",
+  "tag": "v2.0.3",
+  "version": "2.0.3",
+  "notes": "### 更新内容\n- 提示条短时防重弹：全应用 6 个页面统一提示条 2.5 秒自动关闭（带撤销停留 3.5 秒），支持右上角关闭与滑动关闭，新提示立即替换旧提示且切页不再重弹。\n- 分级设置重构：首页置顶高亮「AI 接口设置」，按「背单词设置」「剧集精听设置」「通用与外观」三大清爽分组排布，点击进入对应二级专页，消除拥挤与按钮文字截断。\n- 全应用三档外观主题：新增「跟随系统 / 白天 / 黑夜」即时切换，全应用双主题动态适配并联动系统状态栏与导航栏明暗。\n- 诊断日志彻底合并：扩容至 500 条，统一收录背单词与剧集运行日志，一键复制自动在顶部附上设备与背词单行环境快照。\n- 清理废弃旧更新代码：全应用收口唯一更新引擎与顶部单条自适应新版提醒横幅。",
+  "apkName": "tingjianyingyu-v2.0.3-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.3/tingjianyingyu-v2.0.3-release.apk",
+  "apkSize": 29676424,
+  "sha256": "ac8aff127e50fad7a6a80e9a0adb513cec08669680a31069d4fb6dcbb711dcc3",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
