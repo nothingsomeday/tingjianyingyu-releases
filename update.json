@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.7",
-  "version": "2.0.7",
-  "notes": "1. 剧集单集详情页最上方新增 16:9 完整视频播放区域，无需先切分片段即可直接播放和观看完整一集视频。\n2. 支持整集进度条自由拖动、倍速切换（0.75x / 1.0x / 1.25x / 1.5x）、实时双语/单语/关闭字幕切换、横屏全屏沉浸播放及快退/快进 10 秒。\n3. 自动复用 FFmpeg 软解多声道音轨、5.1 声道人声增益与全局音频互斥，返回或进入片段精听时自动暂停释放。",
-  "apkName": "tingjianyingyu-v2.0.7-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.7/tingjianyingyu-v2.0.7-release.apk",
+  "tag": "v2.0.8",
+  "version": "2.0.8",
+  "notes": "1. 彻底清除旧版当日连对过关与固定插队残留，兼容老存档无损读取。\n2. 每日仅首次作答结算长期记忆与写入拟合日志，当日巩固/快扫绝不污染遗忘曲线。\n3. 新增「稳固（默认）」与「快速」两种当日巩固模式，支持随时切换及末尾收尾快扫。\n4. 新增切后台暂停计时保护与遗忘词重学总耗时累计校准（上限 60 秒）。\n5. 同步更新设置专页与背词页底部按钮动态提示。",
+  "apkName": "tingjianyingyu-v2.0.8-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.8/tingjianyingyu-v2.0.8-release.apk",
   "apkSize": 29791116,
-  "sha256": "ce0c2386b30c81f0d79c113ae44e9ae46539ea978abcce4208bc703ba90809ac",
+  "sha256": "232100a75cb0f687a6e2ac49ade0181b71c43db62d5673a8a7387773744789c7",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
