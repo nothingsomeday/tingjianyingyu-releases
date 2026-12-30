@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.7",
-  "version": "2.1.7",
-  "notes": "- 消除同步脚本阻塞：将官方 YouTube 播放脚本改为非阻塞异步动态注入，并同步绑定加载成功与失败回调；内联脚本入口第一时间回报引擎就绪并全面捕获异常，确保主页面不再被外部脚本阻塞。\n- 补全底层全链路透明诊断日志：新增页面开始、页面完成、脚本引擎就绪、核心域名首次请求被动观测（不拦截、不修改流量）、脚本加载完成、页面控制台告警与错误日志，并保留全部资源、状态码、证书与播放器错误码日志。\n- 新增并发轻量网络连通性探针：播放器初始化时并行探测官方播放脚本可达性，快速记录状态码、字节数与耗时或具体异常，一眼区分应用整体网络受限与网页容器单独受限。\n- 放宽播放器加载等待上限：将超时时间由 12 秒放宽至 25 秒，让底层真实网络或脚本错误有充足时间完整呈现。",
-  "apkName": "tingjianyingyu-v2.1.7-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.7/tingjianyingyu-v2.1.7-release.apk",
+  "tag": "v2.1.8",
+  "version": "2.1.8",
+  "notes": "- 补全系统网页组件环境与生命周期全量诊断日志：记录系统 WebView 包名与版本、视图挂载状态与实际尺寸、关键加载进度节点，并安全捕获渲染进程异常退出防止应用闪退。\n- 改为视图挂载后再加载并内置自动探活与兜底：加载后 1.5 秒无页面开始回调自动发起脚本探活，超过 3 秒无响应依次自动尝试切换软件渲染层重载与清缓存重载；确认渲染进程挂起或异常退出时立即给出清晰的系统网页组件排查提示并保留重试与浏览器打开按钮，无需空等 25 秒。\n- 优化播放器加载与报错区域视觉：告别刺眼纯黑背景，优先以视频封面图叠加柔和深色半透明遮罩呈现，无封面时采用柔和深灰蓝渐变底色。",
+  "apkName": "tingjianyingyu-v2.1.8-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.8/tingjianyingyu-v2.1.8-release.apk",
   "apkSize": 30078005,
-  "sha256": "25ca04160e650b31c85c34a8b97e637aaa7067588b4c019aaf3c2a70b719eca8",
+  "sha256": "1c9124e6046a2c644a6fb5703f986e144590487ef71975c52b0e3392a3a409de",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
