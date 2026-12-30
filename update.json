@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.8",
-  "version": "2.1.8",
-  "notes": "- 补全系统网页组件环境与生命周期全量诊断日志：记录系统 WebView 包名与版本、视图挂载状态与实际尺寸、关键加载进度节点，并安全捕获渲染进程异常退出防止应用闪退。\n- 改为视图挂载后再加载并内置自动探活与兜底：加载后 1.5 秒无页面开始回调自动发起脚本探活，超过 3 秒无响应依次自动尝试切换软件渲染层重载与清缓存重载；确认渲染进程挂起或异常退出时立即给出清晰的系统网页组件排查提示并保留重试与浏览器打开按钮，无需空等 25 秒。\n- 优化播放器加载与报错区域视觉：告别刺眼纯黑背景，优先以视频封面图叠加柔和深色半透明遮罩呈现，无封面时采用柔和深灰蓝渐变底色。",
-  "apkName": "tingjianyingyu-v2.1.8-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.8/tingjianyingyu-v2.1.8-release.apk",
+  "tag": "v2.1.9",
+  "version": "2.1.9",
+  "notes": "### 更新内容\n- 修复部分安卓机型上内置播放器视图挂载后首次加载回调未执行、导致加载和探活一直卡住的问题，改为通过主线程直接派发首次加载并完整记录派发与释放状态。\n- 移除等待单一派发信号的死等风险，确保超时后能顺利执行连通探活、软件层切换与清缓存重试。\n- 新增纯本地极简网页自检步骤，可快速区分是远程脚本环境问题还是系统网页组件自身无法加载任何页面。\n- 完整保留视频封面柔和深色背景、系统网页组件异常中文提示、逛 YouTube 引导配置、透明导入确认弹窗与后台字幕提取，零账号留存且其他学习模块零改动。",
+  "apkName": "tingjianyingyu-v2.1.9-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.9/tingjianyingyu-v2.1.9-release.apk",
   "apkSize": 30078005,
-  "sha256": "1c9124e6046a2c644a6fb5703f986e144590487ef71975c52b0e3392a3a409de",
+  "sha256": "49e5382bdb9fa38b78e4e1bd15ce3f9d5ceb4cc14962d800335f758fa68f6121",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
