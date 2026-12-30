@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.9",
-  "version": "2.1.9",
-  "notes": "### 更新内容\n- 修复部分安卓机型上内置播放器视图挂载后首次加载回调未执行、导致加载和探活一直卡住的问题，改为通过主线程直接派发首次加载并完整记录派发与释放状态。\n- 移除等待单一派发信号的死等风险，确保超时后能顺利执行连通探活、软件层切换与清缓存重试。\n- 新增纯本地极简网页自检步骤，可快速区分是远程脚本环境问题还是系统网页组件自身无法加载任何页面。\n- 完整保留视频封面柔和深色背景、系统网页组件异常中文提示、逛 YouTube 引导配置、透明导入确认弹窗与后台字幕提取，零账号留存且其他学习模块零改动。",
-  "apkName": "tingjianyingyu-v2.1.9-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.9/tingjianyingyu-v2.1.9-release.apk",
+  "tag": "v2.1.10",
+  "version": "2.1.10",
+  "notes": "### 更新内容\n- 根治内置 YouTube 播放器打开后一直加载、最终超时无法播放的问题：之前播放器刚创建就会被界面重绘时的清理逻辑误当作旧实例销毁，导致页面根本没有开始加载。现在前后台切换只负责暂停与恢复，播放器只会在真正离开页面或点击重试时销毁一次。\n- 点击重试后，旧播放器的释放不会再误伤新播放器。\n- 后台字幕听写的低清晰度参数改为官方规范值，长视频听写更省资源；个别不支持的模型会被自动记住，后续导入不再白白多请求一次。\n- 保留封面柔和背景、诊断日志与零账号留存，其他学习模块零改动。",
+  "apkName": "tingjianyingyu-v2.1.10-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.10/tingjianyingyu-v2.1.10-release.apk",
   "apkSize": 30078005,
-  "sha256": "49e5382bdb9fa38b78e4e1bd15ce3f9d5ceb4cc14962d800335f758fa68f6121",
+  "sha256": "90e246ba9ccd42ba44cf2043f648215039960249ccbada9492b646eca1ad1694",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
