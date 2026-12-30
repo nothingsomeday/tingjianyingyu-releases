@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.0",
-  "version": "2.1.0",
-  "notes": "1. 底部第 3 标签正式升级为「逛YouTube」，支持通过安全浏览器找视频并顶栏一键导入、在 YouTube App 分享导入，以及页面内直接粘贴链接导入，全程零账号接触、零 Cookie 留存。\n2. 数据库平滑无损升级，完整保留全部本地剧集与学习进度，同时严格隔离本地剧集与 YouTube 在线视频，防止在线源进入息屏后台复习服务。\n3. 新增匿名字幕提取、自动字幕去噪音去重与自然断句清洗，入库后自动进行 AI 智能分段（未配置或失败时自动回退离线分段）。\n4. 详情页与精听页分支接入官方 YouTube 嵌入式播放器，切后台或熄屏自动暂停，完整支持 0.5x–1.5x 倍速、区间循环、单句复读、上下句跳句、点击台词跳转及 6 步精听与点词查词同步生词本。",
-  "apkName": "tingjianyingyu-v2.1.0-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.0/tingjianyingyu-v2.1.0-release.apk",
-  "apkSize": 30014333,
-  "sha256": "cbcad948b11988688ca2904a2608708548756d37459456ece9115deb6f60e33e",
+  "tag": "v2.1.1",
+  "version": "2.1.1",
+  "notes": "1. 强制绑定支持安全浏览器的浏览器包名打开移动版 YouTube，并补充系统浏览器包可见性声明，防止点击「打开 YouTube 找视频」被直接劫持跳进官方 YouTube App；未安装支持浏览器时优雅提示通过分享或粘贴链接导入。\n2. 顶部卡片下方补充一键分享提示，并加固系统分享接收兼容。\n3. 重构匿名字幕提取为多通道最新安卓端接口（主通道直连 + 页面密钥备用通道 + 网页兜底），原地替换已有格式参数避免重复拼接，解析器同时兼容 JSON 与新版/旧版 XML 字幕并增强诊断日志详情。",
+  "apkName": "tingjianyingyu-v2.1.1-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.1/tingjianyingyu-v2.1.1-release.apk",
+  "apkSize": 30014553,
+  "sha256": "ef9d6cc16908733f1c829e2c60f2d90d185585b0a99876ff51e80aab77b4ed12",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
