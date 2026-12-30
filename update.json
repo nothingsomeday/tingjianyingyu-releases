@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.2",
-  "version": "2.1.2",
-  "notes": "## v2.1.2 更新说明\n\n- 优化「逛YouTube」页引导文案，明确说明已装与未装官方应用时的不同导入方式\n- 安全浏览器顶栏按钮由下载箭头改为圆角方框加号图标，支持停留当前网页后台静默解析与实时提示反馈\n- 关闭网页返回列表时自动展示后台解析进度条，解析完成后即时呈现\n- 新增离屏隐藏网页字幕兜底提取，解决 VPN 环境下字幕风控拦截问题，覆盖全部导入入口",
-  "apkName": "tingjianyingyu-v2.1.2-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.2/tingjianyingyu-v2.1.2-release.apk",
-  "apkSize": 30030937,
-  "sha256": "0de169e7e411b1228bbd0c737477fa541bad87850995fda2484feb787bb0f53c",
+  "tag": "v2.1.3",
+  "version": "2.1.3",
+  "notes": "## v2.1.3 更新说明\n\n- 浏览器顶栏点「＋」或菜单导入瞬间触发清脆短震动，并弹出高优先级静音顶部横幅通知实时展示后台进度与结果\n- 导入完成后点击通知即可直接切回「逛YouTube」页签开始精听；首次打开浏览器温和引导开启通知权限，拒绝不阻塞浏览\n- 升级四通道抗代理风控字幕提取：桌面视频页预热提取访客标识与密钥 → VR 客户端主通道 → 嵌入式与安卓双回退 → 预置匿名同意标识的桌面隐藏网页全量源码扫描\n- 诊断日志完整记录全部通道轨迹与隐藏网页网址、标题及页面长度，便于快速排查",
+  "apkName": "tingjianyingyu-v2.1.3-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.3/tingjianyingyu-v2.1.3-release.apk",
+  "apkSize": 30047321,
+  "sha256": "176172ff16a667f16c8176a64712bb8d7e48fb45989cdeadf089884659e5d6a0",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
