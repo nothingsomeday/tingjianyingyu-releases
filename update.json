@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.13",
-  "version": "2.0.13",
-  "notes": "### 更新内容\n- 耗时统计升级为抗异常中位数，并在最优间隔求解前增加 2.0x–4.0x 代价倍比护栏，防止个别长词拼读耗时拉偏复习排期。\n- 首次结算时按单词纯字母长度附加轻量初始难度偏置（≤5 字母 +0.0、6–8 字母 +0.4、9–11 字母 +0.8、≥12 字母 +1.2），二次及后续复习完全由真实回忆轨迹驱动。\n- 新增可选「听音严选」开关（默认关闭）与「听辨难点」自动标记/无辅助连对 2 次自动摘除机制，正常首次单击揭晓不受影响。\n- 内嵌开源标准英语断字/音节规则表（纯离线，零联网依赖），8 字母及以上长词拼读自动按真实音节插入清晰短停顿，短词保持原匀速节奏。\n- 修复记忆画像第 3 张小卡大数值截断问题，改为中位耗时 + 代价倍比两行紧凑展示。",
-  "apkName": "tingjianyingyu-v2.0.13-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.13/tingjianyingyu-v2.0.13-release.apk",
-  "apkSize": 29840998,
-  "sha256": "17bc737ec0ef7c0d1e95803e63c4b97addc501ce4179a59cf6de442fbae340d2",
+  "tag": "v2.0.14",
+  "version": "2.0.14",
+  "notes": "1. 全应用 4 个底部导航主页面左上角统一接入圆角主菜单按钮，点击即直达全局主菜单。\n2. 原设置页升级为独立二级「主菜单」页，保留置顶 AI 接口设置及全部分组与专页，自动隐藏底部导航栏与更新横幅，并移除多余的背词菜单过渡页。\n3. 新增「空窗口」占位页并调整底部导航顺序为：背单词、剧集精听、空窗口、随身复习，保持锁屏通知直达随身复习。\n4. 精简剧集精听页顶部操作区，将「AI智能分段」与「导入本地视频」统一收纳为右下角等宽紧凑双悬浮按钮并留足底部滚动间距。",
+  "apkName": "tingjianyingyu-v2.0.14-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.14/tingjianyingyu-v2.0.14-release.apk",
+  "apkSize": 29857382,
+  "sha256": "282e297b9bb4b4a7d0fb335d7a8f735d38dd68d32bff4317df4e2482d141c344",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
