@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.6",
-  "version": "2.1.6",
-  "notes": "- 彻底移除黑盒第三方播放器封装库，改用原生系统网页容器直连官方 YouTube 嵌入式接口：彻底消除代理环境下误判离线拒绝加载的问题，保持纯粹 16:9 画面、注入合规来源与跨站引用策略、每 200 毫秒同步进度驱动单句复读与区间循环、切后台或熄屏立即暂停且绝不冻结全局定时器；补全全链路底层网络、脚本与播放器原始错误码（含错误码 153）诊断日志，脚本加载失败即时提醒检查代理分流，保留加载遮罩、12 秒超时兜底、「重试加载」与「在浏览器中打开原视频」按钮。\n- 通道 5 Gemini 长视频听写提速防超时：启用低分辨率抽帧参数显著降低画面消耗并保留完整人声听写精度（接口不支持时自动兼容重试）；优先选用高速 Flash 候选模型并在超时、限流或服务端异常时无缝切换至下一高速模型重试一次；读取与总超时放宽至 180 秒 / 210 秒，稳定支持 20 至 40 分钟长英语视频听写。",
-  "apkName": "tingjianyingyu-v2.1.6-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.6/tingjianyingyu-v2.1.6-release.apk",
-  "apkSize": 30061621,
-  "sha256": "b0f925664beeeb336b4620217de35b7665b06cc397eec6bd8168116e638ccbb3",
+  "tag": "v2.1.7",
+  "version": "2.1.7",
+  "notes": "- 消除同步脚本阻塞：将官方 YouTube 播放脚本改为非阻塞异步动态注入，并同步绑定加载成功与失败回调；内联脚本入口第一时间回报引擎就绪并全面捕获异常，确保主页面不再被外部脚本阻塞。\n- 补全底层全链路透明诊断日志：新增页面开始、页面完成、脚本引擎就绪、核心域名首次请求被动观测（不拦截、不修改流量）、脚本加载完成、页面控制台告警与错误日志，并保留全部资源、状态码、证书与播放器错误码日志。\n- 新增并发轻量网络连通性探针：播放器初始化时并行探测官方播放脚本可达性，快速记录状态码、字节数与耗时或具体异常，一眼区分应用整体网络受限与网页容器单独受限。\n- 放宽播放器加载等待上限：将超时时间由 12 秒放宽至 25 秒，让底层真实网络或脚本错误有充足时间完整呈现。",
+  "apkName": "tingjianyingyu-v2.1.7-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.7/tingjianyingyu-v2.1.7-release.apk",
+  "apkSize": 30078005,
+  "sha256": "25ca04160e650b31c85c34a8b97e637aaa7067588b4c019aaf3c2a70b719eca8",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
