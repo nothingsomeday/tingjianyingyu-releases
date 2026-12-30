@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.4",
-  "version": "2.1.4",
-  "notes": "- 安全浏览器点击导入新增半透明压暗居中确认浮层：手机处于勿扰模式时点击顶栏「＋」或菜单「导入到听见英语精听」也能获得醒目视觉反馈；非视频页明确提醒先进入具体视频播放页，有效视频页展示识别到的视频信息并支持取消或确认后台导入，确认后轻触震动并短暂提示「已开始后台导入 ✓」约 0.6 秒后无动画无缝留在原网页，同时继续保留通知栏后台进度与结果追踪。\n- 新增第 5 通道 Gemini 原生 YouTube 链接字幕听写兜底：前 4 条免费快速匿名提取通道均未获取到英文字幕（含共享节点触发验证拦截或视频无官方字幕）时，若用户已在 AI 设置中配置 Google Gemini，自动通过 Google 服务端直接读取公开视频链接逐句听写带时间戳的英文字幕，彻底绕开出口节点风控限制并补全视频标题与封面，未配置 Gemini 时保留清晰引导提示；全程严格保持零 YouTube 账号与 Cookie 留存。",
-  "apkName": "tingjianyingyu-v2.1.4-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.4/tingjianyingyu-v2.1.4-release.apk",
-  "apkSize": 30063997,
-  "sha256": "12544dd3ff84fbfa93e0085ded2f84b200136b6b9b0ae6cc5c2e46d36286785a",
+  "tag": "v2.1.5",
+  "version": "2.1.5",
+  "notes": "- 彻底修复应用内 YouTube 视频黑屏无法播放：升级官方嵌入式播放器内核至 13.0.0 并显式注入合规来源标识，修正视图尺寸与挂载初始化时机；就绪前居中展示半透明加载提示，超过 12 秒未就绪或出错时给出明确提示并提供「重试加载」与「在浏览器中打开原视频」按钮，同时补全全链路播放诊断日志并修复缓冲就绪态点击底部播放键的即时衔接。\n- 导入提速优化：当前 3 条快速匿名通道已明确触发节点验证限制且已配置 Google Gemini 密钥时，直接跳过 15 秒隐藏网页超时等待，立即进入第 5 通道 Gemini 原生字幕听写。\n- 「逛YouTube」顶部新增免费 Gemini 引导配置卡片（与侧边栏「AI 设置」实时双向同步）：未配置密钥时展示 3 步极简获取引导、直达获取按钮与可切换明暗文的密钥输入框，保存后立即无缝切换回浏览与导入界面；即使在「AI 设置」切换默认厂商，已保存的 Gemini 密钥仍可继续服务「逛YouTube」，清空密钥后自动恢复显示引导卡片。",
+  "apkName": "tingjianyingyu-v2.1.5-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.5/tingjianyingyu-v2.1.5-release.apk",
+  "apkSize": 30451489,
+  "sha256": "8661258c63aaeec3f3b1add4104337dc29c1018bcbec7575c2a0c430fdbbb59b",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
