@@ -1,11 +1,11 @@
 {
-  "tag": "v2.0.14",
-  "version": "2.0.14",
-  "notes": "1. 全应用 4 个底部导航主页面左上角统一接入圆角主菜单按钮，点击即直达全局主菜单。\n2. 原设置页升级为独立二级「主菜单」页，保留置顶 AI 接口设置及全部分组与专页，自动隐藏底部导航栏与更新横幅，并移除多余的背词菜单过渡页。\n3. 新增「空窗口」占位页并调整底部导航顺序为：背单词、剧集精听、空窗口、随身复习，保持锁屏通知直达随身复习。\n4. 精简剧集精听页顶部操作区，将「AI智能分段」与「导入本地视频」统一收纳为右下角等宽紧凑双悬浮按钮并留足底部滚动间距。",
-  "apkName": "tingjianyingyu-v2.0.14-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.0.14/tingjianyingyu-v2.0.14-release.apk",
-  "apkSize": 29857382,
-  "sha256": "282e297b9bb4b4a7d0fb335d7a8f735d38dd68d32bff4317df4e2482d141c344",
+  "tag": "v2.1.0",
+  "version": "2.1.0",
+  "notes": "1. 底部第 3 标签正式升级为「逛YouTube」，支持通过安全浏览器找视频并顶栏一键导入、在 YouTube App 分享导入，以及页面内直接粘贴链接导入，全程零账号接触、零 Cookie 留存。\n2. 数据库平滑无损升级，完整保留全部本地剧集与学习进度，同时严格隔离本地剧集与 YouTube 在线视频，防止在线源进入息屏后台复习服务。\n3. 新增匿名字幕提取、自动字幕去噪音去重与自然断句清洗，入库后自动进行 AI 智能分段（未配置或失败时自动回退离线分段）。\n4. 详情页与精听页分支接入官方 YouTube 嵌入式播放器，切后台或熄屏自动暂停，完整支持 0.5x–1.5x 倍速、区间循环、单句复读、上下句跳句、点击台词跳转及 6 步精听与点词查词同步生词本。",
+  "apkName": "tingjianyingyu-v2.1.0-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.0/tingjianyingyu-v2.1.0-release.apk",
+  "apkSize": 30014333,
+  "sha256": "cbcad948b11988688ca2904a2608708548756d37459456ece9115deb6f60e33e",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
