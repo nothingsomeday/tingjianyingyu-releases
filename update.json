@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.1",
-  "version": "2.1.1",
-  "notes": "1. 强制绑定支持安全浏览器的浏览器包名打开移动版 YouTube，并补充系统浏览器包可见性声明，防止点击「打开 YouTube 找视频」被直接劫持跳进官方 YouTube App；未安装支持浏览器时优雅提示通过分享或粘贴链接导入。\n2. 顶部卡片下方补充一键分享提示，并加固系统分享接收兼容。\n3. 重构匿名字幕提取为多通道最新安卓端接口（主通道直连 + 页面密钥备用通道 + 网页兜底），原地替换已有格式参数避免重复拼接，解析器同时兼容 JSON 与新版/旧版 XML 字幕并增强诊断日志详情。",
-  "apkName": "tingjianyingyu-v2.1.1-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.1/tingjianyingyu-v2.1.1-release.apk",
-  "apkSize": 30014553,
-  "sha256": "ef9d6cc16908733f1c829e2c60f2d90d185585b0a99876ff51e80aab77b4ed12",
+  "tag": "v2.1.2",
+  "version": "2.1.2",
+  "notes": "## v2.1.2 更新说明\n\n- 优化「逛YouTube」页引导文案，明确说明已装与未装官方应用时的不同导入方式\n- 安全浏览器顶栏按钮由下载箭头改为圆角方框加号图标，支持停留当前网页后台静默解析与实时提示反馈\n- 关闭网页返回列表时自动展示后台解析进度条，解析完成后即时呈现\n- 新增离屏隐藏网页字幕兜底提取，解决 VPN 环境下字幕风控拦截问题，覆盖全部导入入口",
+  "apkName": "tingjianyingyu-v2.1.2-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.2/tingjianyingyu-v2.1.2-release.apk",
+  "apkSize": 30030937,
+  "sha256": "0de169e7e411b1228bbd0c737477fa541bad87850995fda2484feb787bb0f53c",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
