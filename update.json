@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.11",
-  "version": "2.1.11",
-  "notes": "### 更新内容\n- 本地播放页补齐标准来源策略，官方播放框在首次请求前就带上来源策略、播放权限与全屏属性，并在就绪时记录播放框属性便于核对。\n- 新增真实网址的官方播放中继页（纯静态页面，不含源码、账号、Cookie 或密钥）。遇到 YouTube 拒绝嵌入（错误码 150/153/101）时，自动依次切换到中继页和无痕域名中继页，每种方式只试一次，切换时保留播放意图和进度。\n- 中继页打不开时立即提示；三种方式都被拒绝才提示可尝试切换代理节点或在浏览器中打开。\n- 保留播放器生命周期修复、封面柔和背景、零账号留存，其他学习模块零改动。",
-  "apkName": "tingjianyingyu-v2.1.11-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.11/tingjianyingyu-v2.1.11-release.apk",
+  "tag": "v2.1.12",
+  "version": "2.1.12",
+  "notes": "### 更新内容\n- 精简主进度日志至 5 KB 以内并将更早历史归档，日常发版流程切至本地单元测试自检后推送标签由云端自动编译、签名与双仓库发布，不再占用本地打包与云盘同步。\n- 改为单一语义版本号配置，内部版本号按公式自动计算，设置页兜底版本号自动读取构建注入值，消除硬编码。\n- 诊断日志页顶部新增「复制诊断摘要」按钮，一键输出包含应用版本、设备与安卓版本、系统网页组件信息、最近网络探活与播放异常及最近 30 条日志的脱敏纯文本摘要，自动屏蔽所有密钥。\n- 完整保留上一版的 YouTube 嵌入错误码 150 中继回退修复及全部学习业务零回归。",
+  "apkName": "tingjianyingyu-v2.1.12-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.12/tingjianyingyu-v2.1.12-release.apk",
   "apkSize": 30094389,
-  "sha256": "94d4b262d9d321f0b6293c34a50e81a5d6f7394e1de7e940c56989a6d4802dda",
+  "sha256": "f43534299e3c6724ae937fa8b9bfd3deae39af18b178ad15ac4833e164602e24",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
