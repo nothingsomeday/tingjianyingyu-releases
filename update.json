@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.10",
-  "version": "2.1.10",
-  "notes": "### 更新内容\n- 根治内置 YouTube 播放器打开后一直加载、最终超时无法播放的问题：之前播放器刚创建就会被界面重绘时的清理逻辑误当作旧实例销毁，导致页面根本没有开始加载。现在前后台切换只负责暂停与恢复，播放器只会在真正离开页面或点击重试时销毁一次。\n- 点击重试后，旧播放器的释放不会再误伤新播放器。\n- 后台字幕听写的低清晰度参数改为官方规范值，长视频听写更省资源；个别不支持的模型会被自动记住，后续导入不再白白多请求一次。\n- 保留封面柔和背景、诊断日志与零账号留存，其他学习模块零改动。",
-  "apkName": "tingjianyingyu-v2.1.10-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.10/tingjianyingyu-v2.1.10-release.apk",
-  "apkSize": 30078005,
-  "sha256": "90e246ba9ccd42ba44cf2043f648215039960249ccbada9492b646eca1ad1694",
+  "tag": "v2.1.11",
+  "version": "2.1.11",
+  "notes": "### 更新内容\n- 本地播放页补齐标准来源策略，官方播放框在首次请求前就带上来源策略、播放权限与全屏属性，并在就绪时记录播放框属性便于核对。\n- 新增真实网址的官方播放中继页（纯静态页面，不含源码、账号、Cookie 或密钥）。遇到 YouTube 拒绝嵌入（错误码 150/153/101）时，自动依次切换到中继页和无痕域名中继页，每种方式只试一次，切换时保留播放意图和进度。\n- 中继页打不开时立即提示；三种方式都被拒绝才提示可尝试切换代理节点或在浏览器中打开。\n- 保留播放器生命周期修复、封面柔和背景、零账号留存，其他学习模块零改动。",
+  "apkName": "tingjianyingyu-v2.1.11-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.11/tingjianyingyu-v2.1.11-release.apk",
+  "apkSize": 30094389,
+  "sha256": "94d4b262d9d321f0b6293c34a50e81a5d6f7394e1de7e940c56989a6d4802dda",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
