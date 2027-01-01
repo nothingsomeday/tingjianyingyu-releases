@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.16",
-  "version": "2.1.16",
-  "notes": "**Full Changelog**: https://github.com/nothingsomeday/tingjianyingyu/compare/v2.1.15...v2.1.16",
-  "apkName": "tingjianyingyu-v2.1.16-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.16/tingjianyingyu-v2.1.16-release.apk",
-  "apkSize": 30209125,
-  "sha256": "2ded1f10f7c1caa1369eddb7f177b175ada809235960fe0781b61beaf2725448",
+  "tag": "v2.1.17",
+  "version": "2.1.17",
+  "notes": "**Full Changelog**: https://github.com/nothingsomeday/tingjianyingyu/compare/v2.1.16...v2.1.17",
+  "apkName": "tingjianyingyu-v2.1.17-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.17/tingjianyingyu-v2.1.17-release.apk",
+  "apkSize": 30241893,
+  "sha256": "69a73f59624531ba002ee40fe8a7de688324e88ccedcaf261f59d7201de71274",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
