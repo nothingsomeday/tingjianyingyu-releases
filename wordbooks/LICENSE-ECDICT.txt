@@ -1,0 +1,2 @@
+The wordbooks in this directory are programmatically generated from ECDICT
+(https://github.com/skywind3000/ECDICT), licensed under the MIT License.

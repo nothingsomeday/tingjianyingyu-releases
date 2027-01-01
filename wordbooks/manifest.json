@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "generatedAtMs": 1798769016596,
+  "license": "MIT (derived from skywind3000/ECDICT)",
+  "categories": [
+    {
+      "id": "all",
+      "label": "全部"
+    },
+    {
+      "id": "middle_school",
+      "label": "中学"
+    },
+    {
+      "id": "cet",
+      "label": "四六级"
+    },
+    {
+      "id": "kaoyan",
+      "label": "考研"
+    },
+    {
+      "id": "tem",
+      "label": "专四专八"
+    },
+    {
+      "id": "abroad",
+      "label": "出国留学"
+    },
+    {
+      "id": "workplace",
+      "label": "职场实用"
+    },
+    {
+      "id": "custom",
+      "label": "我的自导"
+    }
+  ],
+  "books": [
+    {
+      "id": "zk_core",
+      "categoryId": "middle_school",
+      "categoryName": "中学",
+      "name": "中考核心词汇",
+      "examTag": "中考",
+      "description": "覆盖初中英语中考核心词汇（源自 MIT 开源 ECDICT）",
+      "localFileName": "中考核心词汇.txt",
+      "downloadPath": "wordbooks/zk_core.txt",
+      "wordCount": 1600,
+      "sizeBytes": 118499,
+      "sha256": "8bc02e50efc540e15c302010a39f16287a7acfedbcbe3bb90b911427680f40ac"
+    },
+    {
+      "id": "gk_core",
+      "categoryId": "middle_school",
+      "categoryName": "中学",
+      "name": "高考核心词汇",
+      "examTag": "高考",
+      "description": "覆盖高中英语高考核心词汇（源自 MIT 开源 ECDICT）",
+      "localFileName": "高考核心词汇.txt",
+      "downloadPath": "wordbooks/gk_core.txt",
+      "wordCount": 3674,
+      "sizeBytes": 256357,
+      "sha256": "8502741a27740e6efcaa90a7e367dc1a821d76725d403a4bc1338a68c8c89749"
+    },
+    {
+      "id": "cet4_core",
+      "categoryId": "cet",
+      "categoryName": "四六级",
+      "name": "四级核心词汇",
+      "examTag": "四级",
+      "description": "大学英语四级核心备考词汇（源自 MIT 开源 ECDICT）",
+      "localFileName": "四级核心词汇.txt",
+      "downloadPath": "wordbooks/cet4_core.txt",
+      "wordCount": 3846,
+      "sizeBytes": 270953,
+      "sha256": "871b0b8410e387bbe9df1b9512819b7b80c0a283fae1db8f86ee66aa1c7cba1d"
+    },
+    {
+      "id": "cet6_core",
+      "categoryId": "cet",
+      "categoryName": "四六级",
+      "name": "六级核心词汇",
+      "examTag": "六级",
+      "description": "大学英语六级核心与进阶词汇（源自 MIT 开源 ECDICT）",
+      "localFileName": "六级核心词汇.txt",
+      "downloadPath": "wordbooks/cet6_core.txt",
+      "wordCount": 5406,
+      "sizeBytes": 369902,
+      "sha256": "a34e4656b5cba34659997300df4e28dc50f6d99c0857e66570e3e8e1d0ffa009"
+    },
+    {
+      "id": "ky_core",
+      "categoryId": "kaoyan",
+      "categoryName": "考研",
+      "name": "考研核心词汇",
+      "examTag": "考研",
+      "description": "全国硕士研究生入学考试核心词汇（源自 MIT 开源 ECDICT）",
+      "localFileName": "考研核心词汇.txt",
+      "downloadPath": "wordbooks/ky_core.txt",
+      "wordCount": 4801,
+      "sizeBytes": 335385,
+      "sha256": "478e8b6b9aed84b49309e92c1e1fb7ca30fa9688a567214f1b4859b46705fe65"
+    },
+    {
+      "id": "ky_high_freq",
+      "categoryId": "kaoyan",
+      "categoryName": "考研",
+      "name": "考研高频精选",
+      "examTag": "考研",
+      "description": "考研大纲内柯林斯高频核心词，适合冲刺速背",
+      "localFileName": "考研高频精选.txt",
+      "downloadPath": "wordbooks/ky_high_freq.txt",
+      "wordCount": 3742,
+      "sizeBytes": 270261,
+      "sha256": "d44322d90cfe0293471dc816562b9b67f4b05837c36e0dfb8061e1c4c46d902f"
+    },
+    {
+      "id": "tem4_core",
+      "categoryId": "tem",
+      "categoryName": "专四专八",
+      "name": "专四综合词汇",
+      "examTag": "专四",
+      "description": "基于四六级、考研与高频学术词整理的专四备考词库",
+      "localFileName": "专四综合词汇.txt",
+      "downloadPath": "wordbooks/tem4_core.txt",
+      "wordCount": 5674,
+      "sizeBytes": 388174,
+      "sha256": "980c7747f35ae7790d5715235677f96632dc2267c1bb933f50d83531d66b5e23"
+    },
+    {
+      "id": "tem8_adv",
+      "categoryId": "tem",
+      "categoryName": "专四专八",
+      "name": "专八进阶词汇",
+      "examTag": "专八",
+      "description": "面向英语专业高阶阅读与翻译的学术进阶词汇",
+      "localFileName": "专八进阶词汇.txt",
+      "downloadPath": "wordbooks/tem8_adv.txt",
+      "wordCount": 7344,
+      "sizeBytes": 483592,
+      "sha256": "3cfbe5be6dbcb346958c4791f849cdb236639a1660d0e3f9ef37c7e6600da37e"
+    },
+    {
+      "id": "toefl_core",
+      "categoryId": "abroad",
+      "categoryName": "出国留学",
+      "name": "托福核心词汇",
+      "examTag": "托福",
+      "description": "托福阅读与听力核心学术词汇（源自 MIT 开源 ECDICT）",
+      "localFileName": "托福核心词汇.txt",
+      "downloadPath": "wordbooks/toefl_core.txt",
+      "wordCount": 6970,
+      "sizeBytes": 453898,
+      "sha256": "77bb371244342ff7b11f09fca025037db93a5169c3376a29b053eaa643cf06d5"
+    },
+    {
+      "id": "ielts_core",
+      "categoryId": "abroad",
+      "categoryName": "出国留学",
+      "name": "雅思核心词汇",
+      "examTag": "雅思",
+      "description": "雅思听说读写核心词汇（源自 MIT 开源 ECDICT）",
+      "localFileName": "雅思核心词汇.txt",
+      "downloadPath": "wordbooks/ielts_core.txt",
+      "wordCount": 5038,
+      "sizeBytes": 348187,
+      "sha256": "ddea49d8a9ec1080f65f4c24c225eed15d3cd5c70c78755e190912a12d4297a3"
+    },
+    {
+      "id": "gre_core",
+      "categoryId": "abroad",
+      "categoryName": "出国留学",
+      "name": "GRE 核心词汇",
+      "examTag": "GRE",
+      "description": "GRE 高阶学术与逻辑词汇（源自 MIT 开源 ECDICT）",
+      "localFileName": "GRE核心词汇.txt",
+      "downloadPath": "wordbooks/gre_core.txt",
+      "wordCount": 7504,
+      "sizeBytes": 477716,
+      "sha256": "319c5d3dbfbfcccb9418175d5c190ff049131f37ffbe2ec16f85c4dfe93a4a52"
+    },
+    {
+      "id": "oxford_3000",
+      "categoryId": "workplace",
+      "categoryName": "职场实用",
+      "name": "日常高频 3000 词",
+      "examTag": "高频",
+      "description": "覆盖日常交流与职场阅读最常用的 3000+ 核心词汇",
+      "localFileName": "日常高频3000词.txt",
+      "downloadPath": "wordbooks/oxford_3000.txt",
+      "wordCount": 3344,
+      "sizeBytes": 243055,
+      "sha256": "ab096571d07669880922df327f7fa0f78f8ea71da090766f8a798734e080cbb1"
+    },
+    {
+      "id": "collins_3star",
+      "categoryId": "workplace",
+      "categoryName": "职场实用",
+      "name": "柯林斯高频核心词",
+      "examTag": "高频",
+      "description": "柯林斯三星及以上超高频实用词汇，听说读写通吃",
+      "localFileName": "柯林斯高频核心词.txt",
+      "downloadPath": "wordbooks/collins_3star.txt",
+      "wordCount": 3039,
+      "sizeBytes": 224937,
+      "sha256": "56411a9f730d4e55ff15343a00be786ba31ece10de9eb27e34b4db2e1e53d775"
+    },
+    {
+      "id": "workplace_business",
+      "categoryId": "workplace",
+      "categoryName": "职场实用",
+      "name": "职场商务高频词",
+      "examTag": "职场",
+      "description": "精选商务沟通、金融管理、办公协作与科技领域常用词",
+      "localFileName": "职场商务高频词.txt",
+      "downloadPath": "wordbooks/workplace_business.txt",
+      "wordCount": 3168,
+      "sizeBytes": 210853,
+      "sha256": "6722c95f2af0331cd47ea65150f8eff7579b465732e1000debb77effd18addaa"
+    }
+  ]
+}
