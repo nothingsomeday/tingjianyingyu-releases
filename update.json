@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.20",
-  "version": "2.1.20",
-  "notes": "- 底部「认识 / 模糊 / 忘记」新增首次选择方向化展开铺满动效（认识向右、忘记向左、模糊正中向两侧对称展开），支持按钮、单手手势与音量键统一触发，快速连续操作可平滑中断不卡手，完整适配浅色与深色模式高对比度显示。\n- 严格收窄作答音效与震动触发范围，彻底移除首页「学新词」「复习」及剧集生词本入口的误触发提示音，非作答操作一律静默。\n- 彻底解耦「作答震动反馈」与「作答音效提醒」两个开关，修复关闭音效后震动随之失效的问题，四个开关组合完全独立生效并保持全站备份与恢复兼容。",
-  "apkName": "tingjianyingyu-v2.1.20-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.20/tingjianyingyu-v2.1.20-release.apk",
-  "apkSize": 30323817,
-  "sha256": "96a638112e330df69d226c7b6a7cc5182f6fd083314901b57c54341368e9273d",
+  "tag": "v2.1.22",
+  "version": "2.1.22",
+  "notes": "- 彻底移除旧版生硬电子蜂鸣作答音效，内置「柔和木琴风（默认）」「清透水滴风」「轻触钢琴风」「极简微动触感风」「风铃微光风」5 套离线合成精致音效，统一采用柔起柔收包络、低通/带通滤波与内存预热缓存，零延迟、无爆音、无削波，走媒体通道且绝不打断单词朗读、例句或拼读。\n- 在「作答与手势习惯」中新增「音效风格」选项与居中选择弹窗（适配浅/深色主题）：点击风格立即切换并播放「认识」确认音，点右侧「试听」按约 450ms 间隔依次播放「认识 → 模糊 → 忘记」三连短音。\n- 音效风格自动持久化并纳入全站统一备份与恢复，旧版备份缺省自动安全回落为「柔和木琴风」，并继续保持仅在真实单词作答时触发且与「作答震动反馈」完全解耦。",
+  "apkName": "tingjianyingyu-v2.1.22-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.22/tingjianyingyu-v2.1.22-release.apk",
+  "apkSize": 30356585,
+  "sha256": "4eb836260cf6e75670faa08d9e88cbbdf7d932b84434204250eefbbec8f3dbc2",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
