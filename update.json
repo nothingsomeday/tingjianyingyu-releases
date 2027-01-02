@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.26",
-  "version": "2.1.26",
-  "notes": "- 新增高度隔离的「英文男声对比试听」模块：在发音设置页以独立区域展示 4 款免费真实英文男声（原美式男声对照默认、超清美式男声、新闻美式男声、雅思英式男声），每款独立提供「试听」与「选用」按钮；点击试听直接通过真机防吞音通道播放易混辅音对比词组（plus, class, right, light），试听音频存入独立临时缓存，绝不改动原有 224MB 正式离线缓存，选用新音色后按需缓存新词，且后续可一键整块清理。\n- 最小化底层兼容升级：在线语音合成按音色前缀自动提取语言地区码，确保英式男声纯正不串美腔；所有英文男声统一映射到男声字母拼读包保持拼读一致；读取音色配置时若遇未知或未来已移除音色自动安全回退至默认男声。",
-  "apkName": "tingjianyingyu-v2.1.26-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.26/tingjianyingyu-v2.1.26-release.apk",
+  "tag": "v2.1.27",
+  "version": "2.1.27",
+  "notes": "- 10 个易混单字逐词点选试听：在同一高度隔离的试听模块中取消多词连读，改为 10 个精选最小对立易混词（plus/class、enroll/involve、right/light、arrive/alive、very/berry），顶部以紧凑多行胶囊点选，每次试听仅朗读当前选中的单个单词，继续走独立临时目录与头尾防吞音播放链路，绝不改动原有正式离线缓存。\n- 补齐 4 款高清女声形成 8 款男女分组对比：在同一独立试听区内提供「男声（4）」「女声（4）」分组切换，涵盖 4 款男声（原美式、超清美式、新闻美式、雅思英式）与 4 款女声（原美式、超清美式、清晰美式、雅思英式）；所有男声统一映射男声字母包、所有女声统一映射女声字母包，未知或未来移除音色自动安全回退默认音色，主设置页保持单一挂载入口便于随时整块清理。",
+  "apkName": "tingjianyingyu-v2.1.27-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.27/tingjianyingyu-v2.1.27-release.apk",
   "apkSize": 30389353,
-  "sha256": "6f26dd8fc7a2254ee981109334093bbc95c413b47bffc73a55d5c43688ad5148",
+  "sha256": "fa887fef1fd5e3ad5af00ab0a1742e8d75ef3f52c47019dbaf879d81fa55e21d",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
