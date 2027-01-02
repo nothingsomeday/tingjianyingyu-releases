@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.22",
-  "version": "2.1.22",
-  "notes": "- 彻底移除旧版生硬电子蜂鸣作答音效，内置「柔和木琴风（默认）」「清透水滴风」「轻触钢琴风」「极简微动触感风」「风铃微光风」5 套离线合成精致音效，统一采用柔起柔收包络、低通/带通滤波与内存预热缓存，零延迟、无爆音、无削波，走媒体通道且绝不打断单词朗读、例句或拼读。\n- 在「作答与手势习惯」中新增「音效风格」选项与居中选择弹窗（适配浅/深色主题）：点击风格立即切换并播放「认识」确认音，点右侧「试听」按约 450ms 间隔依次播放「认识 → 模糊 → 忘记」三连短音。\n- 音效风格自动持久化并纳入全站统一备份与恢复，旧版备份缺省自动安全回落为「柔和木琴风」，并继续保持仅在真实单词作答时触发且与「作答震动反馈」完全解耦。",
-  "apkName": "tingjianyingyu-v2.1.22-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.22/tingjianyingyu-v2.1.22-release.apk",
+  "tag": "v2.1.23",
+  "version": "2.1.23",
+  "notes": "- 彻底修复全站备份导出后不显示在系统「最近文件」的问题：统一接入标准下载目录写入与索引刷新流程，导出文件改用文本后缀与纯文本类型（内容仍为标准备份格式），导出后立刻出现在手机「最近文件」首位且提示简洁不增多余按钮；导入恢复同步放开文件选择并按内容校验，完整兼容新版与旧版备份文件。\n- 优化当天新学词的复习队列过滤规则：在不改动记忆算法核心参数与排期的前提下，将首次学习日期为今天的新词从当日复习队列、首页待复习总数、逾期欠账统计与复习按钮角标中同源过滤，次日零点后按原定计划正常进入复习，同时不影响「学新词」内部当天巩固。",
+  "apkName": "tingjianyingyu-v2.1.23-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.23/tingjianyingyu-v2.1.23-release.apk",
   "apkSize": 30356585,
-  "sha256": "4eb836260cf6e75670faa08d9e88cbbdf7d932b84434204250eefbbec8f3dbc2",
+  "sha256": "e26685239caf5239af6d617a7bcac397648694bd2be42af298ba6e8f91133530",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
