@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.25",
-  "version": "2.1.25",
-  "notes": "- 彻底修复单词、字母与例句音频播放可能出现的「吞尾音」问题：保留现有全部中英文音色与本地离线音频缓存完全不变，底层静态音轨在保留头部约 80 毫秒静音缓冲基础上将尾部静音缓冲加足至约 120 毫秒；取消此前固定时长盲掐收尾，改为按总帧数播放完成回调安全收尾并附带「总时长 + 350 毫秒」宽松兜底超时，充分适配手机外放与蓝牙耳机延迟；同步修正解码输出按缓冲偏移定位读取，消除罕见带偏移解码帧截断隐患。\n- 修复云端发版重复打包问题：调整自动构建触发条件，仅在推送版本标签或手动触发时执行单次打包与双仓发布，不再因同时推送主分支与标签触发两次重复构建。",
-  "apkName": "tingjianyingyu-v2.1.25-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.25/tingjianyingyu-v2.1.25-release.apk",
-  "apkSize": 30372965,
-  "sha256": "4470611950b9b2a01ff899fdfb7affe1a20b6e3d8c8845b3aa955e409b5d4ac0",
+  "tag": "v2.1.26",
+  "version": "2.1.26",
+  "notes": "- 新增高度隔离的「英文男声对比试听」模块：在发音设置页以独立区域展示 4 款免费真实英文男声（原美式男声对照默认、超清美式男声、新闻美式男声、雅思英式男声），每款独立提供「试听」与「选用」按钮；点击试听直接通过真机防吞音通道播放易混辅音对比词组（plus, class, right, light），试听音频存入独立临时缓存，绝不改动原有 224MB 正式离线缓存，选用新音色后按需缓存新词，且后续可一键整块清理。\n- 最小化底层兼容升级：在线语音合成按音色前缀自动提取语言地区码，确保英式男声纯正不串美腔；所有英文男声统一映射到男声字母拼读包保持拼读一致；读取音色配置时若遇未知或未来已移除音色自动安全回退至默认男声。",
+  "apkName": "tingjianyingyu-v2.1.26-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.26/tingjianyingyu-v2.1.26-release.apk",
+  "apkSize": 30389353,
+  "sha256": "6f26dd8fc7a2254ee981109334093bbc95c413b47bffc73a55d5c43688ad5148",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
