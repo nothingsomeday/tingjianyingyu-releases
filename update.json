@@ -1,11 +1,11 @@
 {
-  "tag": "v2.1.19",
-  "version": "2.1.19",
-  "notes": "**Full Changelog**: https://github.com/nothingsomeday/tingjianyingyu/compare/v2.1.18...v2.1.19",
-  "apkName": "tingjianyingyu-v2.1.19-release.apk",
-  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.19/tingjianyingyu-v2.1.19-release.apk",
-  "apkSize": 30323813,
-  "sha256": "cb36e72792aded9f7682f2fe8224a404b4724a90751fcee130f9ddd0b19387e4",
+  "tag": "v2.1.20",
+  "version": "2.1.20",
+  "notes": "- 底部「认识 / 模糊 / 忘记」新增首次选择方向化展开铺满动效（认识向右、忘记向左、模糊正中向两侧对称展开），支持按钮、单手手势与音量键统一触发，快速连续操作可平滑中断不卡手，完整适配浅色与深色模式高对比度显示。\n- 严格收窄作答音效与震动触发范围，彻底移除首页「学新词」「复习」及剧集生词本入口的误触发提示音，非作答操作一律静默。\n- 彻底解耦「作答震动反馈」与「作答音效提醒」两个开关，修复关闭音效后震动随之失效的问题，四个开关组合完全独立生效并保持全站备份与恢复兼容。",
+  "apkName": "tingjianyingyu-v2.1.20-release.apk",
+  "apkUrl": "https://github.com/nothingsomeday/tingjianyingyu-releases/releases/download/v2.1.20/tingjianyingyu-v2.1.20-release.apk",
+  "apkSize": 30323817,
+  "sha256": "96a638112e330df69d226c7b6a7cc5182f6fd083314901b57c54341368e9273d",
   "mirrors": [
     "https://gh-proxy.org/",
     "https://hk.gh-proxy.org/",
